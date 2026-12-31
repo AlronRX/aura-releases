@@ -6,17 +6,19 @@
 
 <p align="center">
   <strong>Собери вкладки для каждой задачи и возвращай их одним действием.</strong><br>
-  0.2.2 Beta　·　Windows 11 x64　·　Русский интерфейс
+  0.2.3 Beta　·　Windows 11 x64　·　Русский интерфейс
 </p>
 
-<h3 align="center"><a href="https://github.com/AlronRX/aura-releases/releases/download/v0.2.2/AURA-Setup-0.2.2-Beta-Offline-x64.exe">↓ Скачать AURA для Windows · 164 МБ</a></h3>
+<h3 align="center"><a href="https://github.com/AlronRX/aura-releases/releases/download/v0.2.3/AURA-Setup-0.2.3-Beta-Offline-x64.exe">↓ Скачать AURA для Windows · 164 МБ</a></h3>
 
 <p align="center">
-  Движок внутри установщика. Обновление с 0.2.1 весит <strong>8,14 МБ</strong>.<br>
-  <a href="docs/0.2.2.md">Что нового</a>　·　<a href="#установка-и-обновление">Как обновиться</a>　·　<a href="https://github.com/AlronRX/aura-releases/releases/download/v0.2.2/AURA-0.2.2-SHA256.txt">SHA-256</a>　·　<a href="https://github.com/AlronRX/aura-releases/issues/new">Сообщить об ошибке</a>
+  Движок внутри установщика. Обновление с 0.2.2 весит <strong>8,14 МБ</strong>.<br>
+  <a href="docs/0.2.3.md">Что нового</a>　·　<a href="#установка-и-обновление">Как обновиться</a>　·　<a href="https://github.com/AlronRX/aura-releases/releases/download/v0.2.3/AURA-0.2.3-SHA256.txt">SHA-256</a>　·　<a href="https://github.com/AlronRX/aura-releases/issues/new">Сообщить об ошибке</a>
 </p>
 
 <img width="100%" src="media/0.2.2/spaces.png" alt="Пространства Личное, Работа и Отдых поверх главной страницы Black Sand">
+
+> **[Исправлено в 0.2.3 Beta](docs/0.2.3.md)**　В режиме «Авто» боковая панель больше не сворачивается под курсором, когда ты тянешься к кнопке «Новая вкладка». При раскрытии панели сайт остаётся на месте.
 
 ## Верни вкладки на свои места
 
@@ -78,38 +80,38 @@
 
 ## Установка и обновление
 
-**Первая установка.** Скачай [полный EXE для Windows 11 x64](https://github.com/AlronRX/aura-releases/releases/download/v0.2.2/AURA-Setup-0.2.2-Beta-Offline-x64.exe), открой его и выбери **Установить AURA**. Оставь около 2 ГБ свободного места для установки и обновлений. После установки запусти **AURA Beta** через меню «Пуск».
+**Первая установка.** Скачай [полный EXE для Windows 11 x64](https://github.com/AlronRX/aura-releases/releases/download/v0.2.3/AURA-Setup-0.2.3-Beta-Offline-x64.exe), открой его и выбери **Установить AURA**. Оставь около 2 ГБ свободного места для установки и обновлений. После установки запусти **AURA Beta** через меню «Пуск».
 
-**Переход с 0.2.1.** В обычном окне открой **Настройки AURA → Об AURA → Проверить**. Нажми **Установить**, сохрани работу и перезапусти браузер. Автоматическая проверка при включённой настройке выполняется раз в шесть часов. Решение об установке принимаешь ты.
+**Переход с 0.2.2.** В обычном окне открой **Настройки AURA → Об AURA → Проверить**. Нажми **Установить**, сохрани работу и перезапусти браузер. Автоматическая проверка при включённой настройке выполняется раз в шесть часов. Решение об установке принимаешь ты.
 
-> Версия проходит бета-тестирование. Сделай резервную копию важных данных. Сведения об обновлении подписаны ключом AURA. У EXE пока нет подписи издателя Windows Authenticode. [Сверить SHA-256](https://github.com/AlronRX/aura-releases/releases/download/v0.2.2/AURA-0.2.2-SHA256.txt)　·　[Результаты тестов и известные проблемы](docs/0.2.2.md)
+> Версия проходит бета-тестирование. Сделай резервную копию важных данных. Сведения об обновлении подписаны ключом AURA. У EXE пока нет подписи издателя Windows Authenticode. [Сверить SHA-256](https://github.com/AlronRX/aura-releases/releases/download/v0.2.3/AURA-0.2.3-SHA256.txt)　·　[Проверки и ограничения](docs/0.2.3.md)
 
 <details>
 <summary><strong>Установщик, восстановление и данные</strong></summary>
 
-<p align="center"><img src="media/0.2.2/setup.png" width="660" alt="Офлайн-установщик AURA 0.2.2 Beta с выбором ярлыка"></p>
+<p align="center"><img src="media/0.2.3/setup.png" width="660" alt="Офлайн-установщик AURA 0.2.3 Beta с выбором ярлыка"></p>
 
-- Перед резервным копированием закрой все окна. Установленная Beta хранит профиль в `%LOCALAPPDATA%\AURA\FireBased001\Profile`. При переходе с 0.2.1 путь сохраняется.
+- Перед резервным копированием закрой все окна. Установленная Beta хранит профиль в `%LOCALAPPDATA%\AURA\FireBased001\Profile`. При переходе с 0.2.2 путь сохраняется.
 - В переносной копии профиль лежит в `UserData\Profile` рядом с программой. Оставь файл `Portable.flag` рядом с `AURA.exe`.
 - Локальная Preview использует отдельный профиль. Публичные обновления в ней отключены. Запусти обычную Beta или установи её через полный EXE.
 - Если загрузка патча прервалась, закрой окна установленной AURA и открой полный установщик. После прерванной регистрации Windows может предложить **Завершить обновление**.
-- Архив `AURA-0.2.2-win-x64.zip` предназначен для встроенного обновления. Для новой установки нужен EXE.
+- Архив `AURA-0.2.3-win-x64.zip` предназначен для встроенного обновления. Для новой установки нужен EXE.
 
 </details>
 
 <details>
 <summary><strong>Исходники и лицензии</strong></summary>
 
-Скачай [AURA-0.2.2-Source.zip](https://github.com/AlronRX/aura-releases/releases/download/v0.2.2/AURA-0.2.2-Source.zip). В архиве есть исходники приложения, обновлений и установщика, каталог `Mozilla-Overlay` и инструкция `AURA/Build.md`. Автоматические архивы **Source code** от GitHub содержат только материалы репозитория выпусков.
+Скачай [AURA-0.2.3-Source.zip](https://github.com/AlronRX/aura-releases/releases/download/v0.2.3/AURA-0.2.3-Source.zip). В архиве есть исходники приложения, обновлений и установщика, каталог `Mozilla-Overlay` и инструкция `AURA/Build.md`. Автоматические архивы **Source code** от GitHub содержат только материалы репозитория выпусков.
 
 AURA использует Gecko 162.0.2. Исправления движка приходят с новыми выпусками AURA. Изменения файлов Mozilla доступны на условиях [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/). AURA — независимый проект. Mozilla не выпускает и не поддерживает эту сборку.
 
 </details>
 
-<sub>Интерфейс показан на тестовых данных 0.2.2 Beta Preview 1. Окно установки снято в публичной сборке 0.2.2 Beta.</sub>
+<sub>Интерфейс показан на тестовых данных 0.2.2 Beta Preview 1. Установщик показан в версии 0.2.3 Beta.</sub>
 
 ---
 
 <p align="center">
-  <a href="https://github.com/AlronRX/aura-releases/releases">Все выпуски</a>　·　<a href="https://github.com/AlronRX/aura-releases/releases/download/v0.2.2/AURA-0.2.2-Source.zip">Исходники 0.2.2</a>　·　<a href="https://github.com/AlronRX/aura-releases/issues">Обратная связь</a>
+  <a href="https://github.com/AlronRX/aura-releases/releases">Все выпуски</a>　·　<a href="https://github.com/AlronRX/aura-releases/releases/download/v0.2.3/AURA-0.2.3-Source.zip">Исходники 0.2.3</a>　·　<a href="https://github.com/AlronRX/aura-releases/issues">Обратная связь</a>
 </p>
